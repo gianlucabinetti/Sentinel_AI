@@ -8,7 +8,7 @@
 [![OCSF Compliant](https://img.shields.io/badge/OCSF-1.0.0%20Compliant-4B8BBE?logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMTIgMkM2LjQ4IDIgMiA2LjQ4IDIgMTJzNC40OCAxMCAxMCAxMCAxMC00LjQ4IDEwLTEwUzE3LjUyIDIgMTIgMnptMCAxOGMtNC40MSAwLTgtMy41OS04LThzMy41OS04IDgtOCA4IDMuNTkgOCA4LTMuNTkgOC04IDh6IiBmaWxsPSJ3aGl0ZSIvPjwvc3ZnPg==)](https://schema.ocsf.io/)
 [![Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](../LICENSE)
 
-Sentinel AI is a production-grade autonomous security operations center (SOC) built on Cloudflare Workers. It uses AI to automatically detect, analyze, alert, and mitigate security threats in real-time at the edge. Built entirely on Cloudflare's infrastructure, it delivers sub-millisecond responses for known threats and intelligent analysis for unknown payloads—without managing servers.
+Sentinel AI is a production-grade autonomous security operations center (SOC) built on Cloudflare Workers. It uses AI to automatically detect, analyze, alert, and mitigate security threats in real-time at the edge. Built entirely on Cloudflare's infrastructure, it delivers sub-millisecond responses for known threats and intelligent analysis for unknown payloads without managing servers.
 
 **OCSF-Compliant Alerts**: All security findings are formatted using the Open Cybersecurity Schema Framework (OCSF) Detection Finding class, ensuring seamless integration with enterprise SIEM platforms like Splunk and Microsoft Sentinel.
 
