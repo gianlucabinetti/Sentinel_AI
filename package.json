@@ -1,0 +1,35 @@
+{
+  "name": "sentinel-ai",
+  "version": "2.4.1",
+  "description": "An Edge-Native Agentic SOC for the Cloudflare Ecosystem",
+  "author": "Gianluca Binetti",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "start": "wrangler dev",
+    "test": "vitest",
+    "cf-typegen": "wrangler types"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240101.0",
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0",
+    "wrangler": "^4.61.1"
+  },
+  "keywords": [
+    "security",
+    "ai",
+    "cloudflare",
+    "workers",
+    "soc",
+    "threat-detection",
+    "edge-computing",
+    "autonomous-security"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/sentinel-ai"
+  }
+}
